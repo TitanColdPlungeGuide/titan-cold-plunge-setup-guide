@@ -52,7 +52,9 @@ Yes. Environmental heat can impact chiller efficiency and cooling speed.
 This repository is designed for educational and documentation purposes related to cold plunge ownership, setup, and long-term maintenance practices.# titan-cold-plunge-setup-guide
 Complete setup, maintenance, troubleshooting, and optimization documentation for modern cold plunge systems.
 
-## Related Resources
 
-- Recovery tracking notes and routine structure are documented in the companion repository.
-- External article exploring long-term cold plunge maintenance context and habits.
+- ## Related Resources
+
+- [Titan Recovery Tracker](https://github.com/TitanColdPlungeGuide/titan-recovery-tracker)
+
+- [What Most People Get Wrong About Long-Term Cold Plunge Maintenance](https://medium.com/@elliewatkins096/what-most-people-get-wrong-about-long-term-cold-plunge-maintenance-e32eed59330f)
